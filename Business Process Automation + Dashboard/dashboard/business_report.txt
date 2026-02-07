@@ -1,0 +1,8 @@
+BUSINESS EXPENSE REPORT
+=======================
+
+Finance: 7886640.00
+HR: 8068554.00
+IT: 7951218.00
+Operations: 7811082.00
+Sales: 8247943.00
